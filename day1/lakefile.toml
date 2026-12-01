@@ -1,0 +1,7 @@
+name = "day1"
+version = "0.1.0"
+defaultTargets = ["day1"]
+
+[[lean_exe]]
+name = "day1"
+root = "Main"
